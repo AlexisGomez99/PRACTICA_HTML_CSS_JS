@@ -1,0 +1,51 @@
+#tabla{
+
+    border-collapse: collapse;
+    text-align: center;
+    width: 50vw;
+}
+
+form{
+    width: 45vw;  
+    text-align: center;
+    border-collapse: collapse;
+    padding: 15px;
+    align-items: center;
+}
+
+label,input{
+    flex-direction: column;
+    width: 100%;
+    border-radius: 30px;
+}
+h1{
+    text-align: center;
+}
+#contenedor{
+    width: 100%;  /* Ocupa el 100% del ancho del viewport */
+    height: 100%; /* Ocupa el 100% de la altura del viewport */
+    background-color: rgb(61, 145, 145);
+    display: flex;
+    justify-content: center; /*centra los elementos*/
+    flex-wrap: wrap; /*acomoda abajo al achicar la pantalla*/
+    border-radius: 30px;
+    
+}
+
+/* header */
+
+header{
+    border: 1px solid rgb(116, 24, 202);
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 50px;
+    background-color: rgb(55, 9, 99);
+    border-radius: 30px;
+}
+#menu-header{
+    color: rgb(255, 255, 255);
+}
+
+body{
+    background-color: rgb(80, 146, 207);
+}

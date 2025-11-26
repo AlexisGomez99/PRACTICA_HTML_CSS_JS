@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <header>
+        <a id="menu-header" href="./index.html">Inicio</a>
+        <a id="menu-header" href="./index.html">Colores</a>
+        <a id="menu-header" href="./index.html">Textos</a>
+    </header>
+    <h1>Pagina de prueba para aprobar la coloquio</h1>
+    <div id="contenedor">
+        <form>
+            <p><label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" maxlength="20"></p>
+
+            <p><label for="email">Email: </label>
+            <input type="email" id="email"></p>
+
+            <p><label for="password">Password: </label>
+            <input type="password" id="password"></p>
+
+            <p><label for="edad">Edad: </label>
+            <input type="number" id="edad" min="0" max="120"></p>
+
+            
+            <div id="grupo-radio">
+                <p>¿Posee obra social?</p>
+                <p>
+                    <input type="radio" id="ob-si" name="obra-social" value="Si">
+                    <label for="ob-si">Si</label>
+                    <input type="radio" id="ob-no" name="obra-social" value="No">
+                    <label for="ob-no">No</label>
+                </p>
+            </div>
+            
+            <div id="grupo-box">
+                <p>¿Metodo de contacto preferido?</p>
+                <p>
+                    <input type="checkbox" id="cb-email" name="cb-email" value=email>
+                    <label>Email</label>
+                    <input type="checkbox" id="cb-telefono" name="cb-telefono" value="telefono">
+                    <label>Telefono</label>
+                </p>
+            </div>
+            <button type="button" onclick="actualizar()" >Actualizar</button>
+            <button type="button" onclick="agregar()" >Agregar</button>  
+        </form>
+                
+        <div>
+            <table id="tabla">
+                <thead>
+                    <tr>
+                        <th>Nombre</th>
+                        <th>Email</th>
+                        <th>Contraseña</th>
+                        <th>Edad</th>
+                        <th>Obra Social</th>
+                        <th>Contactos</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr id="fila-actualiza">
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>
